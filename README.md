@@ -2,7 +2,7 @@
 
 Predicting heart disease from 11 routine clinical measurements, and comparing seven models to see how much the choice of model actually matters.
 
-Course project for CS 435 Machine Learning at Qassim University.
+Course project for CS 435 Machine Learning
 
 ## Results
 
