@@ -98,33 +98,3 @@ joblib
 ```
 
 The notebook also runs on Google Colab without any setup.
-
-## Repository structure
-
-```
-├── heart_disease_prediction.ipynb   # full analysis: EDA, cleaning, models, evaluation
-├── docs/
-│   └── report.pdf                   # project report
-├── requirements.txt
-└── README.md
-```
-
-## Future work
-
-- Run the neural network through the same 5-fold cross-validation
-- Feature importance with SHAP, to show which measurements drive each prediction
-- A simple web interface where a doctor enters the 11 values and gets a risk prediction
-
-## Team
-
-- Mohammed Abdullah Alzain
-- Jawad Bader Al-Daijy
-- Azzam Saleh Alamil
-- Abdulmajeed Aldosari
-
-## References
-
-1. fedesoriano (2021). Heart Failure Prediction Dataset. Kaggle.
-2. Chulde-Fernández, B., et al. (2025). Classification of Heart Failure Using Machine Learning: A Comparative Study. *Life*, 15(3), 496.
-3. Mahmud, I., et al. (2023). Cardiac Failure Forecasting Based on Clinical Data Using a Lightweight Machine Learning Metamodel. *Diagnostics*, 13(15), 2540.
-4. Cheng, D. (2025). Heart Disease Prediction Using Machine Learning Models. *Proceedings of IWADIC 2025*, Atlantis Press.
